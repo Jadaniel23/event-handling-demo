@@ -1,0 +1,35 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+.container {
+    width: 60%;
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+}
+
+button, input, select {
+    padding: 10px;
+    margin: 10px;
+}
+
+button:hover {
+    background: black;
+    color: white;
+}
+
+#output {
+    margin-top: 20px;
+    padding: 10px;
+    background: white;
+    border: 1px solid gray;
+}
+
+#hoverBox {
+    margin-top: 20px;
+    padding: 20px;
+    background: lightblue;
+}
